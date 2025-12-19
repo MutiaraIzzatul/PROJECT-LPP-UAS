@@ -1,0 +1,25 @@
+{
+  "name": "uas-poisson-production",
+  "version": "1.0.0",
+  "description": "Aplikasi berbasis web untuk **Quality Control (QC)** di manufaktur. Aplikasi ini mencatat data produksi harian dan menggunakan **Distribusi Poisson** untuk memprediksi probabilitas barang cacat pada batch produksi berikutnya.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.2.1",
+    "pg": "^8.16.3",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.7",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "sequelize-cli": "^6.6.3"
+  }
+}
